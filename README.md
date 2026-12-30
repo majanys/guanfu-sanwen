@@ -29,6 +29,10 @@ BaZi, the I Ching, three real-life questions and a line from the *Tao Te Ching*.
 
 可以问：流年、工作、财运、投资习惯、感情、适合做什么、副业创业、个人品牌、孩子的工作和感情、学业。
 
+### 不想安装？
+
+打开 [taotao.se/guanfu](https://taotao.se/guanfu/) 就能用，手机也可以，不用注册。
+
 ### 安装
 
 - **Claude：** 下载 [`guanfu-sanwen.skill`](guanfu-sanwen.skill)，在 Claude 的技能设置里上传。
@@ -69,6 +73,10 @@ The name comes from chapter 16 of the *Tao Te Ching*: all things rise together, 
 6. **A prediction card** records the probability and a due date, so you can come back and score it.
 
 You can ask about the year ahead, work, money, investing habits, love, what suits you, a side business, a personal brand, your grown children, or studies.
+
+### No install
+
+Open [taotao.se/guanfu](https://taotao.se/guanfu/). It works on a phone, with no sign-up.
 
 ### Install
 
